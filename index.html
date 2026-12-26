@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Daily Tasks</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-content">
+      <div><p class="eyebrow">PERSONAL PRODUCTIVITY</p><h1>My Daily Tasks</h1></div>
+      <span class="date-pill">MY TASK BOARD</span>
+    </div>
+  </header>
+  <main class="container">
+    <section class="welcome">
+      <div><p class="eyebrow">STAY ORGANIZED</p><h2>Make today count.</h2><p class="muted">A simple space to plan, prioritize, and complete your daily work.</p></div>
+      <div class="summary"><strong>05</strong><span>Sample tasks</span></div>
+    </section>
+    <section class="panel" aria-labelledby="add-heading">
+      <h2 id="add-heading">Add a new task</h2>
+      <form class="task-form">
+        <label>Task title<input type="text" placeholder="e.g. Complete assignment"></label>
+        <label>Due date<input type="date" value="2027-01-02"></label>
+        <label>Priority<select><option>Low</option><option selected>Medium</option><option>High</option></select></label>
+        <button type="button" class="primary">+ Add Task</button>
+      </form>
+    </section>
+    <section class="task-section" aria-labelledby="tasks-heading">
+      <div class="section-heading"><div><p class="eyebrow">YOUR WORKSPACE</p><h2 id="tasks-heading">Today’s tasks</h2></div>
+        <div class="filters"><button class="filter active" type="button">All</button><button class="filter" type="button">Active</button><button class="filter" type="button">Completed</button></div>
+      </div>
+      <ul class="task-list">
+        <li class="task completed"><input type="checkbox" checked aria-label="Complete review notes"><div class="task-info"><strong>Review lecture notes</strong><span>Due: 2027-01-01</span></div><span class="priority low">Low</span><div class="actions"><button type="button">Edit</button><button type="button">Delete</button></div></li>
+        <li class="task"><input type="checkbox" aria-label="Complete assignment"><div class="task-info"><strong>Complete assignment</strong><span>Due: 2027-01-02</span></div><span class="priority high">High</span><div class="actions"><button type="button">Edit</button><button type="button">Delete</button></div></li>
+        <li class="task"><input type="checkbox" aria-label="Practice HTML and CSS"><div class="task-info"><strong>Practice HTML and CSS</strong><span>Due: 2027-01-03</span></div><span class="priority medium">Medium</span><div class="actions"><button type="button">Edit</button><button type="button">Delete</button></div></li>
+        <li class="task"><input type="checkbox" aria-label="Organize project files"><div class="task-info"><strong>Organize project files</strong><span>Due: 2027-01-04</span></div><span class="priority low">Low</span><div class="actions"><button type="button">Edit</button><button type="button">Delete</button></div></li>
+        <li class="task"><input type="checkbox" aria-label="Push project to GitHub"><div class="task-info"><strong>Push project to GitHub</strong><span>Due: 2027-01-05</span></div><span class="priority high">High</span><div class="actions"><button type="button">Edit</button><button type="button">Delete</button></div></li>
+      </ul>
+    </section>
+  </main>
+  <footer><p>© 2026 My Daily Tasks · Plan it. Do it. Done.</p></footer>
+</body>
+</html>
